@@ -146,5 +146,31 @@
         "n_jobs": 4
       }
     }
+  },
+  "milestone_d_shap": {
+    "timestamp": "2026-04-19T22:36:30.948672+00:00",
+    "git_sha": "684d0bfedea33e49401cde17ed54304d572593e6",
+    "seed": 42,
+    "panel_sha256": "6c3c8641a307deefb13ce264cc6983a54bdf8e3a3b333f60aaaf8b1c590cefd6",
+    "artifacts": {
+      "shap_dir": "outputs/shap/",
+      "figures": [
+        "outputs/report/figures/shap_global_bar_h6.png",
+        "outputs/report/figures/shap_dependence_eps_precaut_vix_regime_Shops_h6.png",
+        "outputs/report/figures/shap_dependence_eps_precaut_vix_regime_Enrgy_h6.png",
+        "outputs/report/figures/shap_waterfall_Enrgy_h6_2008-09_GFC.png",
+        "outputs/report/figures/shap_waterfall_Enrgy_h6_2014-11_SaudiSupply.png",
+        "outputs/report/figures/shap_waterfall_Enrgy_h6_2020-03_COVID.png",
+        "outputs/report/figures/shap_waterfall_Enrgy_h6_2022-02_Russia.png",
+        "outputs/report/figures/shap_heatmap_h6.png"
+      ],
+      "n_shap_arrays": 48,
+      "event_dates": {
+        "2008-09_GFC": "2008-09-30",
+        "2014-11_SaudiSupply": "2014-11-30",
+        "2020-03_COVID": "2020-03-31",
+        "2022-02_Russia": "2022-02-28"
+      }
+    }
   }
 }
