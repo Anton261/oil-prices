@@ -1,0 +1,38 @@
+{
+  "milestone_a_var_shocks": {
+    "timestamp": "2026-04-19T22:10:11.855308+00:00",
+    "git_sha": "unknown",
+    "seed": 42,
+    "panel_sha256": "6c3c8641a307deefb13ce264cc6983a54bdf8e3a3b333f60aaaf8b1c590cefd6",
+    "artifacts": {
+      "shocks": "outputs\\shocks\\shocks_v1.parquet",
+      "decomposition_plot": "outputs/report/figures/historical_decomposition.png",
+      "var_lags": 24,
+      "var_variables": [
+        "dprod",
+        "kilian_rea",
+        "real_oil_price_diff"
+      ],
+      "n_shocks": 456,
+      "validation": {
+        "precaut_peaks": {
+          "Gulf War": {
+            "peak_z": 3.629591164996302,
+            "peak_date": "1990-09-30"
+          },
+          "Iraq buildup": {
+            "peak_z": 1.2922712391584399,
+            "peak_date": "2003-02-28"
+          },
+          "Russia-Ukraine": {
+            "peak_z": 1.843963813827856,
+            "peak_date": "2022-02-28"
+          }
+        },
+        "agg_demand_china_mean": 0.4563735636826187,
+        "threshold_z": 1.25,
+        "passed": true
+      }
+    }
+  }
+}
