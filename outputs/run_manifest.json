@@ -34,5 +34,88 @@
         "passed": true
       }
     }
+  },
+  "milestone_b_targets": {
+    "timestamp": "2026-04-19T22:16:38.604280+00:00",
+    "git_sha": "266bd834b2fcaef2c361622dfb4b02dc6b15d34f",
+    "seed": 42,
+    "panel_sha256": "6c3c8641a307deefb13ce264cc6983a54bdf8e3a3b333f60aaaf8b1c590cefd6",
+    "artifacts": {
+      "targets": "outputs/targets/Y_v1.parquet",
+      "targets_sign": "outputs/targets/Y_sign_v1.parquet",
+      "n_targets": 48,
+      "sectors": [
+        "NoDur",
+        "Durbl",
+        "Manuf",
+        "Enrgy",
+        "Chems",
+        "BusEq",
+        "Telcm",
+        "Utils",
+        "Shops",
+        "Hlth",
+        "Money",
+        "Other"
+      ],
+      "horizons": [
+        1,
+        3,
+        6,
+        12
+      ],
+      "alignment_check": {
+        "passed": true,
+        "h1_check": -0.2122,
+        "h3_check": -0.07529999999999998
+      }
+    }
+  },
+  "milestone_b_features": {
+    "timestamp": "2026-04-19T22:16:57.205773+00:00",
+    "git_sha": "266bd834b2fcaef2c361622dfb4b02dc6b15d34f",
+    "seed": 42,
+    "panel_sha256": "6c3c8641a307deefb13ce264cc6983a54bdf8e3a3b333f60aaaf8b1c590cefd6",
+    "artifacts": {
+      "features": "outputs/features/X_v1.parquet",
+      "feature_summary": "outputs/report/tables/feature_summary.csv",
+      "n_features": 33,
+      "n_rows": 456,
+      "features_list": [
+        "eps_supply",
+        "eps_agg_demand",
+        "eps_precaut",
+        "eps_supply_lag1",
+        "eps_supply_lag2",
+        "eps_supply_lag3",
+        "eps_agg_demand_lag1",
+        "eps_agg_demand_lag2",
+        "eps_agg_demand_lag3",
+        "eps_precaut_lag1",
+        "eps_precaut_lag2",
+        "eps_precaut_lag3",
+        "eps_supply_cum3m",
+        "eps_agg_demand_cum3m",
+        "eps_precaut_cum3m",
+        "dom_is_supply",
+        "dom_is_agg_demand",
+        "dom_is_precaut",
+        "shock_sign",
+        "shock_magnitude",
+        "contamination_flag",
+        "vix_level",
+        "vix_regime",
+        "vix_is_proxy",
+        "fed_regime_num",
+        "credit_spread_ig",
+        "credit_spread_hy",
+        "hy_available",
+        "Recession",
+        "oil_ret_3m",
+        "oil_ret_12m",
+        "net_oil_price_3yr",
+        "oil_vol_6m_monthly"
+      ]
+    }
   }
 }
