@@ -253,7 +253,11 @@ def summarize_backtest(ls: pd.DataFrame, horizon: int, label: str = "v3") -> dic
 
 # --- Plotting ----------------------------------------------------------------
 
-def plot_cumulative_ls(all_ls: dict[int, pd.DataFrame], out_path: Path) -> None:
+def plot_cumulative_ls(
+    all_ls: dict[int, pd.DataFrame],
+    out_path: Path,
+    title: str = "Cross-sectional ranker — long top-3 / short bottom-3 each month",
+) -> None:
     """Cumulative L-S strategy return over time for each horizon."""
     fig, axes = plt.subplots(2, 2, figsize=(13, 8), sharex=True)
     for ax, h in zip(axes.flat, sorted(all_ls.keys())):
@@ -266,10 +270,7 @@ def plot_cumulative_ls(all_ls: dict[int, pd.DataFrame], out_path: Path) -> None:
         ax.fill_between(cum.index, 0, cum.values, alpha=0.2, color="#1f3b66")
         ax.set_title(f"h = {h}m  |  cumulative long-short abnormal return", fontsize=10, loc="left")
         ax.grid(alpha=0.3)
-    fig.suptitle(
-        "v3 cross-sectional ranker — long top-3 / short bottom-3 each month",
-        fontsize=12, fontweight="bold",
-    )
+    fig.suptitle(title, fontsize=12, fontweight="bold")
     fig.tight_layout()
     fig.savefig(out_path, dpi=130, bbox_inches="tight")
     plt.close(fig)

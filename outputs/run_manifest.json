@@ -286,5 +286,33 @@
         }
       }
     }
+  },
+  "milestone_c_v4_momentum": {
+    "timestamp": "2026-04-20T00:36:27.686632+00:00",
+    "git_sha": "8d4fa29fa01a8885c1f4b14fc711b9fcb31748e9",
+    "seed": 42,
+    "panel_sha256": "6c3c8641a307deefb13ce264cc6983a54bdf8e3a3b333f60aaaf8b1c590cefd6",
+    "artifacts": {
+      "v4a_oof": "outputs/oof/oof_reg_v4a.parquet",
+      "v4a_metrics": "outputs/report/tables/oof_metrics_v4a.csv",
+      "v4a_mean_r2": -0.2461735112111294,
+      "v4a_mean_edge": -0.0534084084084084,
+      "v4b_oof": "outputs/oof/oof_pooled_xgb_v4b.parquet",
+      "v4b_metrics": "outputs/report/tables/oof_metrics_v4b.csv",
+      "v4b_mean_r2": -0.037286855360729176,
+      "v4b_mean_edge": -0.08364189189189188,
+      "v4c_scores": "outputs/oof/ranker_scores_v4c.parquet",
+      "v4c_summary": "outputs/report/tables/ranking_summary_v4c.csv",
+      "v4c_mean_sharpe": 0.16637132151344688,
+      "v4c_mean_top3_hit": 0.26797897897897893,
+      "comparison": "outputs/report/tables/v1v2v3_vs_v4_comparison.csv",
+      "momentum_features": [
+        "own_ret_1m",
+        "own_ret_3m",
+        "own_mom_12_1",
+        "own_vol_6m",
+        "cross_rank_12_1"
+      ]
+    }
   }
 }
