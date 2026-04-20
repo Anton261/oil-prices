@@ -172,5 +172,59 @@
         "2022-02_Russia": "2022-02-28"
       }
     }
+  },
+  "milestone_c_v2": {
+    "timestamp": "2026-04-19T23:58:44.101078+00:00",
+    "git_sha": "81473067dd19b1eaa98a265af90e00ab1213adc6",
+    "seed": 42,
+    "panel_sha256": "6c3c8641a307deefb13ce264cc6983a54bdf8e3a3b333f60aaaf8b1c590cefd6",
+    "artifacts": {
+      "oof_xgb": "outputs/oof/oof_pooled_xgb_v2.parquet",
+      "oof_clf": "outputs/oof/oof_pooled_clf_v2.parquet",
+      "oof_ridge": "outputs/oof/oof_pooled_ridge_v2.parquet",
+      "metrics": "outputs/report/tables/oof_metrics_v2.csv",
+      "comparison": "outputs/report/tables/v1_v2_comparison.csv",
+      "xgb_mean_r2": -0.033864487082395985,
+      "xgb_mean_edge": -0.08984834834834833,
+      "clf_mean_edge": -0.07667267267267266,
+      "ridge_mean_r2": -0.10379872658823197,
+      "ridge_mean_edge": -0.056987987987987966,
+      "v1_mean_edge": -0.06037387387387389,
+      "v2_xgb_reg_mean_edge": -0.08984834834834833,
+      "v2_xgb_clf_mean_edge": -0.07667267267267266,
+      "pooled_xgb_params": {
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.7,
+        "min_child_weight": 10,
+        "reg_alpha": 0.5,
+        "reg_lambda": 1.0,
+        "random_state": 42,
+        "tree_method": "hist",
+        "n_jobs": 4
+      },
+      "trimmed_features": [
+        "eps_supply",
+        "eps_agg_demand",
+        "eps_precaut",
+        "eps_supply_lag1",
+        "eps_agg_demand_lag1",
+        "eps_precaut_lag1",
+        "contamination_flag",
+        "vix_level",
+        "vix_regime",
+        "fed_regime_num",
+        "credit_spread_ig",
+        "credit_spread_hy",
+        "hy_available",
+        "Recession",
+        "oil_ret_3m",
+        "oil_ret_12m",
+        "net_oil_price_3yr",
+        "oil_vol_6m_monthly"
+      ]
+    }
   }
 }
